@@ -90,14 +90,16 @@ Current controls:
 - global daily cap
 - optional Cloudflare Turnstile
 
-Recommended public settings:
+Recommended public settings, loosened for shared NAT / hackathon Wi-Fi.
+Address cooldown, per-address daily cap, and the global daily cap are unchanged
+so one person or the whole faucet still cannot drain quickly:
 
 ```env
 REQUIRE_TURNSTILE=true
 ADDRESS_COOLDOWN_SECONDS=86400
-IP_COOLDOWN_SECONDS=3600
+IP_COOLDOWN_SECONDS=60
 ADDRESS_DAILY_CLAIM_LIMIT=1
-IP_DAILY_CLAIM_LIMIT=5
+IP_DAILY_CLAIM_LIMIT=30
 GLOBAL_DAILY_CLAIM_LIMIT=200
 ```
 
