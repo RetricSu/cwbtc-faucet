@@ -73,10 +73,10 @@ export const config = {
   faucetPrivateKey: privateKeyEnv(),
 
   claimAmountRaw: process.env.CLAIM_AMOUNT_RAW ?? '10000000000',
-  addressCooldownSeconds: numberEnv('ADDRESS_COOLDOWN_SECONDS', 86400),
-  ipCooldownSeconds: numberEnv('IP_COOLDOWN_SECONDS', 3600),
-  addressDailyClaimLimit: numberEnv('ADDRESS_DAILY_CLAIM_LIMIT', 1),
-  ipDailyClaimLimit: numberEnv('IP_DAILY_CLAIM_LIMIT', 5),
+  addressCooldownSeconds: numberEnv('ADDRESS_COOLDOWN_SECONDS', 600),
+  ipCooldownSeconds: numberEnv('IP_COOLDOWN_SECONDS', 60),
+  addressDailyClaimLimit: numberEnv('ADDRESS_DAILY_CLAIM_LIMIT', 3),
+  ipDailyClaimLimit: numberEnv('IP_DAILY_CLAIM_LIMIT', 30),
   globalDailyClaimLimit: numberEnv('GLOBAL_DAILY_CLAIM_LIMIT', 200),
 
   databasePath: process.env.DATABASE_PATH ?? './data/faucet.sqlite',
